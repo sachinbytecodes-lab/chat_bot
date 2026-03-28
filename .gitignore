@@ -1,0 +1,13 @@
+# Environments
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Secrets (Ye GitHub par nahi jayenge)
+.env
+
+# VS Code settings
+.vscode/
+
+.DS_Store
